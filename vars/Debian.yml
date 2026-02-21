@@ -1,0 +1,11 @@
+---
+
+python_packages:
+    - python3-pymysql
+
+docker_packages:
+    - docker-ce
+    - docker-ce-cli
+    - docker-compose
+    - docker-buildx-plugin
+
