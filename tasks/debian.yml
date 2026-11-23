@@ -30,7 +30,7 @@
 
 - name: install required package
   apt:
-    name: "{{ docker_packages }}"
+    name: "{{ item }}"
     state: present
     update_cache: true
   with_items:
